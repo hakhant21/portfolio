@@ -84,7 +84,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h4 className="font-medium text-white">Email</h4>
-                      <p className="text-gray-400">mail@hakhant.site</p>
+                      <p className="text-gray-400">mail@hakhant.com</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">

@@ -75,7 +75,7 @@ export async function sendEmail(formData) {
   const mailOptions = {
     from: `"Website Contact" <${process.env.SENDER_EMAIL}>`,
     to: process.env.RECIPIENT_EMAIL,
-    subject: `New Contact: ${name} - ${email} from hakhant.site`,
+    subject: `New Contact: ${name} - ${email} from <${process.env.SENDER_EMAIL}>`,
     text: `
       Name: ${name}
       Email: ${email}

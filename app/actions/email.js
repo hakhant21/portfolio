@@ -68,14 +68,14 @@ export async function sendEmail(formData) {
 
   // Configure transporter
   const transporter = nodemailer.createTransport(MailtrapTransport({
-    token: process.env.MAILTRAP_TOKEN
+    token: process.env.MAILTRAP_API_TOKEN
   }))
 
   // Email options
   const mailOptions = {
-    from: `"Website Contact" <${process.env.SENDER_EMAIL}>`,
-    to: process.env.RECIPIENT_EMAIL,
-    subject: `New Contact: ${name} - ${email} from <${process.env.SENDER_EMAIL}>`,
+    from: `"Website Contact" ${name} <${email}>`,
+    to: process.env.SENDER_EMAIL,
+    subject: `New Contact: ${name} - ${email} from Portfolio Website`,
     text: `
       Name: ${name}
       Email: ${email}

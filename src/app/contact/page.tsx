@@ -73,13 +73,7 @@ export default function ContactPage() {
             <span className="contact-modal-icon" aria-hidden="true"><FiCheck /></span>
             <p className="eyebrow">Note received</p>
             <h2 id="contact-modal-title">Thank you for<br /><span>reaching out.</span></h2>
-            <p id="contact-modal-copy">
-              {notificationSent
-                ? 'Your note was saved and sent. I’ll be in touch soon.'
-                : 'Your note was saved. Email notification isn’t configured right now, so you can also reach me directly at '}
-              {!notificationSent && <a href="mailto:mail@hakhant.com">mail@hakhant.com</a>}
-              {!notificationSent && '.'}
-            </p>
+            <p id="contact-modal-copy">Your note was saved. I’ll be in touch soon.</p>
             <div className="contact-modal-actions">
               {!notificationSent && <a className="contact-modal-mail" href="mailto:mail@hakhant.com">Email me directly <FiArrowUpRight /></a>}
               <button type="button" className="contact-modal-done" onClick={closeModal}>Close</button>

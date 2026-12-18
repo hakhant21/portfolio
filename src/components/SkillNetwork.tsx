@@ -178,7 +178,6 @@ export default function SkillNetwork({ skills, experiences }: { skills: Skill[];
           <ambientLight intensity={1.6} /><pointLight position={[0, 2, 5]} intensity={16} color="#b4fff0" /><pointLight position={[-3, -2, 1]} intensity={8} color="#ff987e" />
           <Graph items={items} edges={edges} selected={selected} onSelect={selectManually} reducedMotion={prefersReducedMotion} />
         </Canvas>
-        <span className="network-caption">Auto-selects every 3 seconds · Choose a skill to pause</span>
       </div>
       <aside className="network-inspector" aria-live={manuallySelected ? 'polite' : 'off'}>
         <p className="eyebrow">A living toolkit</p>

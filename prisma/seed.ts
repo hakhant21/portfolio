@@ -137,7 +137,7 @@ const experiences = [
     skills: ['Laravel', 'API design', 'PHP', 'MySQL', 'Docker', 'MQTT / IoT', 'Cloud infrastructure', 'Redis'],
     current: false,
     published: true,
-    sortOrder: 1,
+    sortOrder: 2,
   },
   {
     slug: 'solution-hubs',
@@ -149,7 +149,7 @@ const experiences = [
     skills: ['Laravel', 'API design', 'PHP', 'MySQL'],
     current: false,
     published: true,
-    sortOrder: 2,
+    sortOrder: 3,
   },
   {
     slug: 'securelink',
@@ -161,7 +161,7 @@ const experiences = [
     skills: ['Laravel', 'API design', 'PHP', 'MySQL', 'Vue.js'],
     current: false,
     published: true,
-    sortOrder: 3,
+    sortOrder: 4,
   },
   {
     slug: 'linn-it-solutions',
@@ -173,7 +173,7 @@ const experiences = [
     skills: ['Laravel', 'PHP', 'MySQL', 'API design'],
     current: false,
     published: true,
-    sortOrder: 4,
+    sortOrder: 5,
   },
   {
     slug: 'sunflower-it-solutions',
@@ -185,7 +185,7 @@ const experiences = [
     skills: ['Laravel', 'PHP', 'MySQL'],
     current: false,
     published: true,
-    sortOrder: 5,
+    sortOrder: 6,
   },
 ]
 

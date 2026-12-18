@@ -1708,7 +1708,7 @@ button {
 /* Contrast and the skill-to-experience network */
 :root { --muted: #c1ceca; --faint: #a6b5b0; }
 .desktop-links a, .nav-cta { color: #d3ddd8; }
-.wordmark small, .rail-info > span, .experience-period, .network-caption, .record-count { color: #b2c0bc; }
+.wordmark small, .rail-info > span, .experience-period, .record-count { color: #b2c0bc; }
 .hero-intro, .feature-details > p:not(.eyebrow), .principle-copy p, .archive-head > p:last-child, .archive-card-copy > p:not(.eyebrow), .about-heading > p:last-child, .story-copy p, .principle-grid p, .detail-heading > p:last-child, .detail-description, .contact-heading > p:last-child, .contact-aside > p, .experience-summary, .experience-entry li { color: #c2ceca; }
 .rail-info small, .experience-company, .experience-skill-tags span, .network-inspector > p:not(.eyebrow), .contact-aside > span, .contact-form input::placeholder, .contact-form textarea::placeholder { color: #aebdb8; }
 .archive-count, .archive-card-image > span, .hero-art-top, .hero-art-bottom span, .hero-footnote, .scroll-hint, .detail-state, .footer-wrap > span { color: #b5c3bf; }
@@ -1719,7 +1719,6 @@ button {
 .network-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(250px, .7fr); gap: 18px; }
 .network-visual { position: relative; align-self: start; width: 100%; height: 440px; min-height: 0; overflow: hidden; border: 1px solid rgba(209,229,220,.2); background: radial-gradient(ellipse at 50% 46%, rgba(35,87,83,.28), rgba(11,20,29,.86) 70%); }
 .network-visual canvas { display: block; width: 100%; height: 100%; }
-.network-caption { position: absolute; bottom: 14px; left: 17px; color: #d0dad6; font-size: 9px; }
 .network-label { display: inline-block; padding: 5px 7px; border: 1px solid rgba(210,240,230,.19); color: #f5faf7; background: rgba(8,14,23,.9); font-size: 11px; font-weight: 600; white-space: nowrap; text-shadow: 0 1px 5px #000; }
 .network-label.selected { border-color: var(--mint); color: #d8fff4; background: rgba(16,35,38,.96); }
 .network-inspector { height: 440px; min-height: 0; padding: 23px 20px; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--rule); background: var(--panel); }

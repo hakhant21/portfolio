@@ -4,7 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
+    "release": "bash scripts/release.sh",
+    "release:preview": "bash scripts/release.sh preview",
+    "release:merge": "bash scripts/release.sh merge",
+    "release:promote": "bash scripts/release.sh promote",
+    "release:ship": "bash scripts/release.sh ship",
+    "dev:preview": "vercel env run -e preview -- next dev --turbopack",
+    "db:migrate:preview": "vercel env run -e preview -- prisma migrate deploy",
+    "db:seed:preview": "vercel env run -e preview -- prisma db seed",
     "build": "prisma generate && next build",
+    "vercel-build": "prisma generate && prisma migrate deploy && prisma db seed && next build",
     "start": "next start",
     "lint": "eslint .",
     "db:generate": "prisma generate",
@@ -40,6 +49,7 @@
     "eslint-config-next": "^15.5.31",
     "prisma": "6.19.0",
     "tsx": "^4.20.3",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "vercel": "^69.5.1"
   }
 }

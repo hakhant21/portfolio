@@ -1235,6 +1235,168 @@ button {
   color: var(--coral);
 }
 
+.contact-modal-backdrop {
+  position: fixed;
+  z-index: 120;
+  inset: 0;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  background: rgba(4, 9, 14, .78);
+  backdrop-filter: blur(9px);
+  animation: modal-fade .18s ease-out;
+}
+
+.contact-modal {
+  position: relative;
+  width: min(100%, 470px);
+  padding: 46px 42px 40px;
+  border: 1px solid rgba(164, 234, 217, .24);
+  background: linear-gradient(160deg, var(--panel-raised), var(--panel) 62%, var(--void));
+  box-shadow: 0 34px 90px rgba(0, 0, 0, .55);
+  animation: modal-rise .24s ease-out;
+}
+
+.contact-modal::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 74px;
+  height: 2px;
+  content: '';
+  background: var(--mint);
+}
+
+.contact-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: #b8c2be;
+  font-size: 16px;
+  cursor: pointer;
+  transition: border-color .2s ease, color .2s ease;
+}
+
+.contact-modal-close:hover,
+.contact-modal-close:focus-visible {
+  border-color: var(--mint);
+  color: var(--mint);
+  outline: 0;
+}
+
+.contact-modal-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 27px;
+  border: 1px solid rgba(164, 234, 217, .34);
+  border-radius: 50%;
+  color: var(--mint);
+  background: rgba(164, 234, 217, .08);
+  font-size: 20px;
+}
+
+.contact-modal .eyebrow {
+  margin: 0 0 13px;
+}
+
+.contact-modal h2 {
+  margin: 0 0 20px;
+  font-family: var(--display);
+  font-size: clamp(35px, 5vw, 46px);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -.035em;
+}
+
+.contact-modal h2 span {
+  color: var(--mint);
+}
+
+.contact-modal>p:not(.eyebrow) {
+  margin: 0;
+  color: #b7c4c0;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.contact-modal>p a {
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-modal-actions {
+  margin-top: 30px;
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  border-top: 1px solid var(--rule);
+}
+
+.contact-modal-mail {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mint);
+  font-size: 11px;
+}
+
+.contact-modal-done {
+  min-height: 42px;
+  padding: 0 22px;
+  border: 0;
+  background: var(--mint);
+  color: var(--void);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-modal-mail+.contact-modal-done {
+  margin-left: auto;
+}
+
+@keyframes modal-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modal-rise {
+  from { opacity: 0; transform: translateY(14px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 520px) {
+  .contact-modal {
+    padding: 38px 26px 28px;
+  }
+
+  .contact-modal-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-modal-mail,
+  .contact-modal-done {
+    justify-content: center;
+  }
+
+  .contact-modal-mail+.contact-modal-done {
+    margin-left: 0;
+  }
+}
+
 .honeypot {
   position: absolute;
   width: 1px;
